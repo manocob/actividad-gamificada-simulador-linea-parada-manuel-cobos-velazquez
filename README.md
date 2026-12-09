@@ -2,7 +2,7 @@
 Actividad gamificada: simulador Línea parada. Manuel Cobos Velázquez
 
 ## Idiomas
-El juego está disponible en **español** e **inglés** (selector `ES` / `EN` en la cabecera) e incluye un **glosario técnico visual y bilingüe** (botón 📖) con lectura en voz alta. Los términos técnicos se muestran siempre también en español, el idioma de la empresa.
+El simulador está disponible en **español**, **inglés** y **francés** (selector `ES` / `EN` / `FR` en la cabecera) e incluye un **glosario técnico visual y multilingüe** (botón 📖) con lectura en voz alta. Los términos técnicos se muestran siempre también en español, el idioma de la empresa.
 
 La traducción se aplica a todo lo que se ve en pantalla, a los informes, a lo que se copia al portapapeles y a los PDF, sin modificar la lógica del juego: los códigos de partida, el ranking y las partidas guardadas funcionan igual en cualquier idioma.
 
